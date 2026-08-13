@@ -6,6 +6,9 @@
   "bin": {
     "tsx2wc": "./bin/tsx2wc.js"
   },
+  "scripts": {
+    "test": "node --test"
+  },
   "dependencies": {
     "@tsx2wc/compiler": "workspace:*",
     "@tsx2wc/runtime": "workspace:*"

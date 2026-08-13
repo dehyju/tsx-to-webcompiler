@@ -3,8 +3,10 @@
   "version": "0.1.0",
   "description": "An open source project idea, making a compiler that lets a developer write up a component in TSX and compile it into JS to be used anywhere that runs HTML.",
   "main": "index.js",
+  "private": true,
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "pnpm -r run build",
+    "test": "pnpm -r run test"
   },
   "keywords": [
     "Compiler",
@@ -12,7 +14,7 @@
     "TypeScript",
     "TSX"
   ],
-  "author": "dehyju",
+  "author": "Stephen Leong",
   "license": "MIT",
   "packageManager": "pnpm@10.22.0"
 }

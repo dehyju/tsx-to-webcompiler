@@ -8,6 +8,9 @@
   "exports": {
     ".": "./dist/index.js"
   },
+  "scripts": {
+    "test": "node --test"
+  },
   "dependencies": {
     "@tsx2wc/types": "workspace:*",
     "typescript": "^5.6.0"
