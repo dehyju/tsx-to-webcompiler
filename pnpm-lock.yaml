@@ -1,0 +1,44 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .: {}
+
+  packages/cli:
+    dependencies:
+      '@tsx2wc/compiler':
+        specifier: workspace:*
+        version: link:../compiler
+      '@tsx2wc/runtime':
+        specifier: workspace:*
+        version: link:../runtime
+
+  packages/compiler:
+    dependencies:
+      '@tsx2wc/types':
+        specifier: workspace:*
+        version: link:../types
+      typescript:
+        specifier: ^5.6.0
+        version: 5.9.3
+
+  packages/jsx-runtime: {}
+
+  packages/runtime: {}
+
+  packages/types: {}
+
+packages:
+
+  typescript@5.9.3:
+    resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
+    engines: {node: '>=14.17'}
+    hasBin: true
+
+snapshots:
+
+  typescript@5.9.3: {}
