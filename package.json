@@ -1,0 +1,18 @@
+{
+  "name": "tsx2wc",
+  "version": "0.1.0",
+  "description": "An open source project idea, making a compiler that lets a developer write up a component in TSX and compile it into JS to be used anywhere that runs HTML.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "Compiler",
+    "Web Components",
+    "TypeScript",
+    "TSX"
+  ],
+  "author": "dehyju",
+  "license": "MIT",
+  "packageManager": "pnpm@10.22.0"
+}
